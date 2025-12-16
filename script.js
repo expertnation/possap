@@ -179,7 +179,7 @@ function generateSampleApprovalNumber() {
 function populateSampleData() {
     const approvalInput = document.querySelector('.approval-input');
     if (approvalInput && !approvalInput.value) {
-        approvalInput.value = 'PSS08180000755480';
+        approvalInput.value = 'PSS08180000755470';
         validateApprovalNumber();
     }
 }
